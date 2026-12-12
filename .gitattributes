@@ -1,0 +1,6 @@
+# Preserve the exact bytes checked by results/formal/frozen.sha256.
+/quality.py -text
+/retrieval.py -text
+/benchmark.py -text
+/clauses.tsv -text
+/model-sha256.txt -text
