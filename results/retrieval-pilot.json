@@ -1,0 +1,56 @@
+[
+  {
+    "batch": 32,
+    "block": 100003,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 2850.2560634049764,
+    "p95_ms": 11.31666824221611,
+    "peak_allocated_mib": 70.1259765625
+  },
+  {
+    "batch": 32,
+    "block": 8192,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 1614.3658060585853,
+    "p95_ms": 19.971233792603016,
+    "peak_allocated_mib": 13.22705078125
+  },
+  {
+    "batch": 32,
+    "block": 32768,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 2450.8363717914417,
+    "p95_ms": 13.124227523803711,
+    "peak_allocated_mib": 28.56494140625
+  },
+  {
+    "batch": 512,
+    "block": 100003,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 35489.01295586067,
+    "p95_ms": 14.574320986866951,
+    "peak_allocated_mib": 255.82080078125
+  },
+  {
+    "batch": 512,
+    "block": 8192,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 22222.297923842685,
+    "p95_ms": 23.164144717156887,
+    "peak_allocated_mib": 28.82568359375
+  },
+  {
+    "batch": 512,
+    "block": 32768,
+    "documents": 100003,
+    "repeats": 20,
+    "queries_per_second": 30533.060351758628,
+    "p95_ms": 16.888410784304142,
+    "peak_allocated_mib": 89.26708984375
+  }
+]

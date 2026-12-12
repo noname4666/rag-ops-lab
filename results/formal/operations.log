@@ -1,0 +1,42 @@
+start
+ask
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+12 ['R13-1'] index
+repair
+rebuild_subject ['R13-2']
+ask
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+14 ['R13-2'] normal
+rollback
+ask
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/zhengshaohuai/projects/rag-ops-lab/runtime/transformers/generation/configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+12 ['R13-1'] index
+replay
+["context", "restore_context", [{"query": "index", "found": ["R13-2"]}, {"query": "retrieval", "found": ["R13-2"]}, {"query": "context", "found": []}]]
+impact
+test-0001 0193b28acecac8d9 ['R13-2'] 14
+test-0013 d95ecaace9355e0b ['R13-1'] 12
+test-0014 0193b28acecac8d9 ['R13-1'] 12
+test-0015 0193b28acecac8d9 ['R13-2'] 12
+test-0022 0193b28acecac8d9 ['R13-2'] 14
+test-0023 0193b28acecac8d9 ['R13-1'] 12
+test-0024 d95ecaace9355e0b ['R13-2'] 14
+test-0025 0193b28acecac8d9 ['R13-2'] 14
+test-0026 d95ecaace9355e0b ['R13-1'] 12
+test-0038 0193b28acecac8d9 ['R13-2'] 14
+clean

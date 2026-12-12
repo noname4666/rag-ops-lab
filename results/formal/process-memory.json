@@ -1,0 +1,8 @@
+{
+  "documents": 1000003,
+  "batch": 512,
+  "block": 32768,
+  "samples": 39,
+  "max_observed_process_mib": 376,
+  "source": "nvidia-smi sample maximum"
+}
